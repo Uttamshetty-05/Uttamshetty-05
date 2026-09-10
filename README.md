@@ -33,6 +33,7 @@ A digital tipping platform developed to simplify payments between customers and 
 ### 💻 Technical Skills
 
 * Java Programming & OOP Concepts
+* SpringBoot and API Testing
 * HTML, CSS, JavaScript
 * MySQL Database Management
 * Git & GitHub Version Control
